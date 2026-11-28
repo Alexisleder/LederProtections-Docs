@@ -211,6 +211,7 @@ messages:
 
     # Sincronización
     sync:
+      failed: "&cNo se pudo cargar protections.yml. Escrituras bloqueadas. Repara el archivo y ejecuta /lep sync."
       success: "&aSincronizado. &7Protecciones: &f{protections} &8| &7Chunks: &f{chunks}"
       clean: "&aSin problemas tras sincronizar."
       warning: "&eSincronizado con &f{issues} &eadvertencia(s). Usa &f/lep check&e."

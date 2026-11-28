@@ -211,6 +211,7 @@ messages:
 
     # Sync
     sync:
+      failed: "&cCould not load protections.yml. Writes are blocked. Repair the file and run /lep sync."
       success: "&aSynced. &7Protections: &f{protections} &8| &7Chunks: &f{chunks}"
       clean: "&aNo issues after sync."
       warning: "&eSynced with &f{issues} &ewarning(s). Use &f/lep check&e."

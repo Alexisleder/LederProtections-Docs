@@ -4,7 +4,7 @@
 resource-pack:
   # LP does not include, host, send or remove resource packs.
   # off: vanilla menus. external: track the pack delivered by your server/manager.
-  mode: off
+  mode: "off"
   external:
     # Exact UUID of the pack containing YOUR menu assets. Reconnect after changing.
     pack-id: ""
@@ -958,7 +958,7 @@ public-protections:
     other:
       enabled: true
       material: "COMPASS"
-      head-texture: "ee7700096b5a2a87386d6205b4ddcc14fd33cf269362fa6893499431ce77bf9"
+      head-texture: ""
       name: "Otros"
       description: "Protecciones sin una categoría específica."
 

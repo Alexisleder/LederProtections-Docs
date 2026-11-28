@@ -1,5 +1,5 @@
 name: LederProtections
-version: '1.5.0'
+version: '1.5.1'
 main: com.alexisleder.lederprotections.LederProtections
 api-version: '1.21'
 author: AlexisLeder
@@ -38,12 +38,11 @@ commands:
       - protections
       - protecciones
       - p
-  warps:
+  pwarps:
     description: Opens the public protection directory.
     usage: /<command>
     aliases:
-      - pwarps
-      - protectionwarps
+      - lpwarps
 
 permissions:
   lederprotections.inspect.others:

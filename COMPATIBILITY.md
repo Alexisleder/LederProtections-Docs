@@ -1,5 +1,22 @@
 # Compatibility
 
+## 1.5.1 directory and storage changes — 2026-11-27
+
+| Local test server | Java | WorldGuard | WorldEdit |
+|---|---:|---|---|
+| Paper 1.21.8 | 21 | 7.0.14 | 7.3.19 |
+| Spigot 26.2 | 25 | 7.0.17 | 7.4.4 |
+| Paper 26.3 | 25 | 7.0.19 | 7.4.6 |
+
+Each test server loaded one synthetic protection with its WorldGuard region.
+The console resolved `/pwarps`, `/lpwarps`, and `/p warps` and received the
+player-only response for each. With automatic backup restoration disabled for
+the test, `/lep sync` reported the damaged file and blocked writes. After the
+file was repaired, another sync restored one protection across four indexed
+chunks. Shutdown preserved the repaired file. In-game GUI rendering and
+Bedrock interaction still need a player session.
+
+
 LP does not include or deliver a resource pack. Server-provided themes use ordinary
 model keys/CMD and optional tracking of an exact external pack UUID. This is not a
 native item-registry adapter or certification of third-party pack managers. See

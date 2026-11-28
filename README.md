@@ -2,7 +2,7 @@
 
 A configurable protection-stone plugin for Minecraft servers. LederProtections uses WorldGuard regions and adds player-friendly protection management, configurable access rules, roles, GUIs, optional economy features, holograms, diagnostics, and migration tools.
 
-**Documentation version:** 1.5.0
+**Documentation version:** 1.5.1
 **Supported server families:** Spigot, Paper, Purpur, and compatible Bukkit forks
 **Recommended:** Paper (where a supported build is available)
 
@@ -49,7 +49,7 @@ For detailed setup, see the [Installation](https://github.com/Alexisleder/LederP
 | Command | Purpose |
 |---|---|
 | `/p` | Open your protection menu. |
-| `/warps` | Browse public protections. |
+| `/pwarps` | Browse public protections. |
 | `/lep admin` | Open the administrative protection browser. |
 | `/lep hooks` | Inspect detected integrations. |
 | `/lep check` | Run diagnostics. |
@@ -81,16 +81,16 @@ When reporting a problem, include the LederProtections version (`/lep version`),
 - [FAQ](https://github.com/Alexisleder/LederProtections-Docs/wiki/FAQ)
 - [Changelog](https://github.com/Alexisleder/LederProtections-Docs/wiki/Changelog)
 
-## 1.5.0 configuration and guides
+## 1.5.1 configuration and guides
 
-- [Downloadable defaults / Archivos de configuración](resources/v1.5.0/): config,
+- [Downloadable defaults / Archivos de configuración](resources/v1.5.1/): config,
   menus, stones, English/Spanish messages and plugin metadata reference.
-- [Menu examples](resources/v1.5.0/examples/): vanilla, heads and external model.
-- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.5.0)
+- [Menu examples](resources/v1.5.1/examples/): vanilla, heads and external model.
+- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.5.1)
 - [GUI customization](https://github.com/Alexisleder/LederProtections-Docs/wiki/GUI-Themes)
 - [External packs](https://github.com/Alexisleder/LederProtections-Docs/wiki/External-Resource-Packs)
 
 No resource pack or automatic pack delivery is bundled. `/p home <name or ID>` uses
 accessible protections and the existing teleport rules. `gui-style` migrates to menus.yml
 with backups. Check [compatibility](COMPATIBILITY.md) before selecting server versions.
-Documentation availability does not imply the 1.5.0 JAR is already published on Modrinth.
+Documentation availability does not imply the 1.5.1 JAR is already published on Modrinth.
