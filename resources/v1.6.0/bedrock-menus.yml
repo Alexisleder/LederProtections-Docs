@@ -1,0 +1,70 @@
+# Native Geyser/Floodgate forms. Java players always use inventories.
+native-forms: true
+fallback-to-inventory: true
+show-icons: true
+# Use menus.yml IDs here to keep specific screens as inventories.
+inventory-menus: []
+# Local Bedrock texture paths by button key. No downloads required.
+icons:
+  management: textures/items/book_writable
+  public-settings: textures/items/sign
+  back: textures/ui/arrow_left
+  close: textures/ui/cancel
+  confirm: textures/ui/confirm
+labels:
+  es:
+    input: Escribe un valor. Usa clear para borrar o cancel para cancelar.
+    protection-left: Teletransportarse
+    protection-right: Ver protección
+    member-left: Cambiar rol
+    member-right: Retirar acceso
+    directory-left: Ver perfil
+    directory-right: Añadir o quitar de favoritos
+    point-left: Usar mi posición
+    point-right: Restablecer punto
+    back: Volver
+    enable: Activar
+    disable: Desactivar
+    inherit: Heredar
+    save-hint: Pulsa Enviar para guardar los cambios.
+    reset-role: Elige el rol que quieres restablecer.
+    reset: Restablecer reglas
+    remove: Retirar acceso
+    unblock: Desbloquear jugador
+    edit: Editar
+    choose-icon: Elegir icono
+    cycle-category: Cambiar a la siguiente categoría
+    feature: Destacar protección
+    unfeature: Quitar de destacadas
+    hide: Ocultar del directorio
+    unhide: Volver a mostrar en el directorio
+    change-to: Cambiar a
+    unavailable: No se pudo abrir el formulario.
+  en:
+    input: Enter a value. Use clear to erase or cancel to go back.
+    protection-left: Teleport
+    protection-right: View protection
+    member-left: Change role
+    member-right: Remove access
+    directory-left: View profile
+    directory-right: Toggle favorite
+    point-left: Use my position
+    point-right: Reset destination
+    back: Back
+    enable: Enable
+    disable: Disable
+    inherit: Inherit
+    save-hint: Tap Submit to save your changes.
+    reset-role: Choose the role to reset.
+    reset: Reset rules
+    remove: Remove access
+    unblock: Unblock player
+    edit: Edit
+    choose-icon: Choose icon
+    cycle-category: Switch to next category
+    feature: Feature protection
+    unfeature: Remove from featured
+    hide: Hide from directory
+    unhide: Show in directory again
+    change-to: Change to
+    unavailable: Could not open the form.

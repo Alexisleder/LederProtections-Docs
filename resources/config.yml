@@ -45,6 +45,15 @@ resource-pack:
 # - en
 language: "es"
 
+# ES: Controla la consulta al tocar una piedra ajena. No concede permisos de edición.
+# EN: Controls viewing another player's stone. Never grants editing permissions.
+# DISABLED = sin acceso de visitantes / no visitor access through stones
+# PUBLIC_ONLY = solo perfiles publicados y visibles / published, visible profiles only
+# ALL = incluye privadas en modo consulta / include private stones in read-only mode
+# El directorio público conserva sus permisos / The public directory keeps its own permissions.
+protection-interaction:
+  visitor-access: PUBLIC_ONLY
+
 # ES: Activa logs extra para depuración.
 # EN: Enables extra debug logs.
 #

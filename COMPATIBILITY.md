@@ -1,5 +1,13 @@
 # Compatibility
 
+## Stable release 1.6.0
+
+[Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
+
+Paper 1.21.8 (Java 21), Spigot 26.2, Paper 26.3 and Paper 26.4 build 58 (Java 25 on 26.x) passed startup, command and storage recovery checks using an isolated test protection. The 26.3 check also used older language files.
+
+Paper 26.4 build 58 is an alpha build. WorldEdit 7.4.6 warned that this Minecraft version was untested. WorldGuard 7.0.21 loaded. These checks do not establish full gameplay or Geyser compatibility on 26.4.
+
 ## 1.5.1 directory and storage changes — 2026-11-27
 
 | Local test server | Java | WorldGuard | WorldEdit |
@@ -67,20 +75,11 @@ See the [runtime checklist](https://github.com/Alexisleder/LederProtections-Docs
 
 ## Optional integrations
 
-### Geyser / Floodgate preview
+### Geyser and Floodgate
 
-LP detects Bedrock players through the optional public Floodgate 2 API or Geyser API,
-never by username prefixes. With the API available on the backend, Bedrock users
-receive ordinary inventory menus, readable fallback titles and vanilla state items;
-the Java resource pack is not offered to them. Custom player-head menu icons use a
-plain item fallback with their names/lore. Authorization stays on the Java server
-and uses the connected player's UUID.
+Native forms are enabled by default in `bedrock-menus.yml`. Make the Geyser or Floodgate API available on the backend running LederProtections. A proxy-only installation may leave the backend unable to detect Bedrock players. Detection uses the API, never a name prefix.
 
-Install/configure Floodgate on the backend when it lives behind a proxy; merely
-installing it on the proxy does not expose its API to LP. This integration does not
-implement native Bedrock forms or a Bedrock resource pack. Automated tests cover
-disabling Java theme rendering for detected Bedrock players; real crossplay tests,
-including linked accounts and permission checks, are pending.
+Java players keep inventory menus. Bedrock players can also use inventory fallback. Permissions are checked on the server using the connected identity. No extra forms plugin or Bedrock resource pack is required.
 
 Sources: [Floodgate API](https://geysermc.org/wiki/floodgate/api/),
 [Geyser API](https://geysermc.org/wiki/geyser/api/),

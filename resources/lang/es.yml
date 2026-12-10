@@ -1537,3 +1537,27 @@ rule-categories:
   MECHANISMS: Mecanismos
   ENTITIES: Entidades y combate
   ITEMS: Objetos y transporte
+
+access:
+  denied: "&cNo tienes acceso a este menú de protección."
+  title: "&8Consulta · {name}"
+  name: "&b{name}"
+  lore: ["&7Dueño: &f{owner}", "&7Área: &f{size}", "&8Solo consulta"]
+  offline: "&cIndica el nombre exacto de un jugador conectado."
+  missing: "&cMira una piedra a menos de 8 bloques o indica su ID."
+  summary: "&7Rol: &f{role} &7· Piedra: &f{view} &7· Política: &f{mode}"
+  owner: Dueño
+  coowner: Codueño
+  member: Miembro
+  visitor: Visitante
+  blocked: Bloqueado
+  DENIED: Sin acceso
+  READ_ONLY: Solo consulta
+  MANAGEMENT: Panel propio según permisos
+  admin: Administración global
+  bypass: Ignorar reglas de juego
+  rules: Editar reglas
+  members: Gestionar miembros
+  profile: Editar perfil público
+  remove-lore: ["&7{role}", "&eClic derecho para retirar acceso"]
+  remove-help: ["&7Puedes retirar miembros con clic derecho."]

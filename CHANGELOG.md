@@ -1,5 +1,31 @@
 # LederProtections Changelog
 
+## LederProtections 1.6.0 — Native Bedrock menus and protection access
+
+**Stable release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
+
+### Bedrock
+
+- Players detected through Geyser or Floodgate can manage protections with native forms. Java keeps the inventory menus. No additional forms plugin or resource pack is required.
+- Edit all rules for a role in one scrolling form. Submit once to save changed switches. Closing the form discards edits.
+- Configure co-owner permissions with switches. Environmental rules retain the option to inherit the server setting.
+- Use text fields for directory searches and public profile edits. Confirm purchases, upgrades, removals and role resets.
+- Customize labels, icons, inventory exceptions and fallback behavior in `bedrock-menus.yml`.
+
+### Protection access
+
+- By default, visitors can inspect a stone only when its profile is published and visible. Members can read their own protection's summary. Blocked players cannot open its menus. Owners and global administrators retain management access.
+- Read-only summaries omit exact stone coordinates and internal IDs. Co-owners only see management sections they can use.
+- Java inventory clicks and Bedrock responses share server-side checks. Changes to roles, permissions or protection data can invalidate an open menu. Duplicate, expired and replaced form responses are ignored.
+- Rule editing through chat and the public API uses the same authorization policy. Gameplay bypass and read-only inspection do not grant management rights.
+
+### Administration and upgrade
+
+- Run `/lep debug access <player> [id]` with `lederprotections.admin`. Look at a stone within eight blocks or specify its ID. Console users must supply the ID. The player must be online. Development debug mode can remain disabled.
+- Existing installations default to `protection-interaction.visitor-access: PUBLIC_ONLY`. Choose `ALL` for broader read-only access or `DISABLED` to disable visitor access through stones. Public directory permissions remain separate.
+- Back up the plugin folder, replace the JAR and restart. Existing translations are preserved and missing keys fall back to bundled translations.
+- WorldGuard and WorldEdit remain required. Check their compatibility and Geyser support before upgrading Minecraft.
+
 ## 1.5.1 — Directory permissions and storage reliability
 
 - With unauthorized completions hidden, players only see LP's standalone directory commands when they can use them. The server refreshes their command list when directory access changes.

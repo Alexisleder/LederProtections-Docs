@@ -2,7 +2,10 @@
 
 A configurable protection-stone plugin for Minecraft servers. LederProtections uses WorldGuard regions and adds player-friendly protection management, configurable access rules, roles, GUIs, optional economy features, holograms, diagnostics, and migration tools.
 
-**Documentation version:** 1.5.1
+**Stable release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
+
+Bedrock players can use native forms through Geyser or Floodgate. Java players keep inventory menus. Visitors can only inspect published, visible profiles by default. Administrators can check access with `/lep debug access <player> [id]`.
+
 **Supported server families:** Spigot, Paper, Purpur, and compatible Bukkit forks
 **Recommended:** Paper (where a supported build is available)
 
@@ -25,12 +28,13 @@ A configurable protection-stone plugin for Minecraft servers. LederProtections u
 | Minecraft | Java | Notes |
 |---|---:|---|
 | 1.21.x | 21 | Use matching WorldEdit and WorldGuard builds. |
-| 26.x | 25 | Use builds compatible with your exact server version. |
+| 26.x | 25 | Support for 26.4 is preliminary. Use builds compatible with your exact server version. |
 
 WorldEdit and WorldGuard are required. Paper is recommended; Spigot and compatible forks are supported for the listed game versions. Folia is not currently supported. Check the [Modrinth version list](https://modrinth.com/plugin/lederprotections/versions) for the exact game versions supported by each release.
 
-Optional integrations:
+Optional integrations
 
+- **Geyser or Floodgate** for native Bedrock menus. See [bedrock-menus.yml](resources/bedrock-menus.yml).
 - **Vault** plus a compatible economy plugin for paid features.
 - **PlaceholderAPI** for external placeholders in supported displays and integrations.
 
@@ -39,7 +43,7 @@ Optional integrations:
 1. Stop the server and install compatible builds of WorldEdit and WorldGuard.
 2. Download the LederProtections release for your Minecraft version from [Modrinth](https://modrinth.com/plugin/lederprotections).
 3. Put the plugin JAR in the server's `plugins` folder and start the server.
-4. Review `plugins/LederProtections/config.yml`, `menus.yml` and `stones.yml`.
+4. Review `plugins/LederProtections/config.yml`, `menus.yml`, `bedrock-menus.yml` and `stones.yml`.
 5. Check the installation with `/lep version` and `/lep check`.
 
 For detailed setup, see the [Installation](https://github.com/Alexisleder/LederProtections-Docs/wiki/Installation) and [Dependencies](https://github.com/Alexisleder/LederProtections-Docs/wiki/Dependencies) pages.
@@ -51,6 +55,7 @@ For detailed setup, see the [Installation](https://github.com/Alexisleder/LederP
 | `/p` | Open your protection menu. |
 | `/pwarps` | Browse public protections. |
 | `/lep admin` | Open the administrative protection browser. |
+| `/lep debug access <player> [id]` | Explain protection access for an online player (admin). |
 | `/lep hooks` | Inspect detected integrations. |
 | `/lep check` | Run diagnostics. |
 | `/lep reload` | Reload supported configuration. |
@@ -81,16 +86,15 @@ When reporting a problem, include the LederProtections version (`/lep version`),
 - [FAQ](https://github.com/Alexisleder/LederProtections-Docs/wiki/FAQ)
 - [Changelog](https://github.com/Alexisleder/LederProtections-Docs/wiki/Changelog)
 
-## 1.5.1 configuration and guides
+## 1.6.0 configuration and guides
 
-- [Downloadable defaults / Archivos de configuración](resources/v1.5.1/): config,
+- [Downloadable defaults / Archivos de configuración](resources/v1.6.0/): config,
   menus, stones, English/Spanish messages and plugin metadata reference.
-- [Menu examples](resources/v1.5.1/examples/): vanilla, heads and external model.
-- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.5.1)
+- [Menu examples](resources/v1.6.0/examples/): vanilla, heads and external model.
+- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
 - [GUI customization](https://github.com/Alexisleder/LederProtections-Docs/wiki/GUI-Themes)
 - [External packs](https://github.com/Alexisleder/LederProtections-Docs/wiki/External-Resource-Packs)
 
 No resource pack or automatic pack delivery is bundled. `/p home <name or ID>` uses
 accessible protections and the existing teleport rules. `gui-style` migrates to menus.yml
 with backups. Check [compatibility](COMPATIBILITY.md) before selecting server versions.
-Documentation availability does not imply the 1.5.1 JAR is already published on Modrinth.

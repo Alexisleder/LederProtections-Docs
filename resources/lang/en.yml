@@ -1536,3 +1536,27 @@ rule-categories:
   MECHANISMS: Mechanisms
   ENTITIES: Entities and combat
   ITEMS: Items and transport
+
+access:
+  denied: "&cYou cannot access this protection menu."
+  title: "&8View · {name}"
+  name: "&b{name}"
+  lore: ["&7Owner: &f{owner}", "&7Area: &f{size}", "&8Read only"]
+  offline: "&cEnter the exact name of an online player."
+  missing: "&cLook at a protection stone within 8 blocks or provide its ID."
+  summary: "&7Role: &f{role} &7· Stone: &f{view} &7· Policy: &f{mode}"
+  owner: Owner
+  coowner: Co-owner
+  member: Member
+  visitor: Visitor
+  blocked: Blocked
+  DENIED: Access denied
+  READ_ONLY: Read only
+  MANAGEMENT: Management subject to permissions
+  admin: Global administration
+  bypass: Bypass gameplay rules
+  rules: Edit rules
+  members: Manage members
+  profile: Edit public profile
+  remove-lore: ["&7{role}", "&eRight-click to remove access"]
+  remove-help: ["&7Right-click a member to remove access."]
