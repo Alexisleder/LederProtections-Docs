@@ -1,10 +1,12 @@
 # Compatibility
 
-## 1.6.1 verification
+## Stable release 1.6.1
+
+[Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)
 
 Tested reloads and restarts on Paper 1.21.8, upgrades from 1.5.1 on Spigot 26.2 and from 1.6.0 on Paper 26.3. Paper 26.4 alpha build 58 passed startup, command and storage recovery checks. Support for 26.4 remains preliminary. [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1)
 
-## Stable release 1.6.0
+## Release 1.6.0
 
 [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
 
@@ -27,7 +29,6 @@ the test, `/lep sync` reported the damaged file and blocked writes. After the
 file was repaired, another sync restored one protection across four indexed
 chunks. Shutdown preserved the repaired file. In-game GUI rendering and
 Bedrock interaction still need a player session.
-
 
 LP does not include or deliver a resource pack. Server-provided themes use ordinary
 model keys/CMD and optional tracking of an exact external pack UUID. This is not a

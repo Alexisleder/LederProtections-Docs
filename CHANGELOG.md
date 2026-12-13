@@ -1,6 +1,8 @@
 # LederProtections Changelog
 
-## Upcoming 1.6.1 | Custom stones and safer configuration reloads
+## LederProtections 1.6.1 | Custom stones and safer configuration reloads
+
+**Stable release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)
 
 ### Fixes
 
@@ -18,7 +20,7 @@ If a previous release already restored unwanted stones, remove them again after 
 
 ## LederProtections 1.6.0 — Native Bedrock menus and protection access
 
-**Stable release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
+**Release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
 
 ### Bedrock
 
@@ -54,7 +56,6 @@ If a previous release already restored unwanted stones, remove them again after 
 - Editing one protection reuses the serialized YAML of unchanged protections. Safe saves still verify the temporary snapshot and replace the file before acknowledging the edit.
 - If removing a protection stone fails during persistence, LP cancels the break and attempts to restore the original WorldGuard regions. Read-only storage also stops creation and upgrades before charging a player or changing a region.
 - The global protection count placeholder and menu context lookup no longer copy the entire repository.
-
 
 ## 1.5.0 — Customizable Menus & Protection Insights
 

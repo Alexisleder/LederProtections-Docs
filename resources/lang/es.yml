@@ -112,7 +112,9 @@ messages:
     give-usage: "&cUso correcto: /{label} give <jugador> <tipo> <cantidad>"
     give-sender: "&aEntregaste &e{amount} &apiedra(s) &e{type} &aa &e{player}&a."
     give-target: "&aRecibiste &e{amount} &apiedra(s) &e{type}&a."
-    reload: "&aRecargado. &7Tipos: &f{types}"
+    reload: "&aRecargado. &7Tipos: &f{types} &8({ms} ms)"
+    invalid-yaml: "&cNo se aplicaron cambios. Revisa {file} y la consola."
+    stones-reload-failed: "&cNo se pudo recargar stones.yml por completo. Revisa la consola. &7Tipos activos: &f{types}"
 
     # Renombrar protección
     rename-usage: "&cUso correcto: /{label} rename [id] <nuevo nombre>"
@@ -320,6 +322,7 @@ messages:
     break-not-owner: "&cSolo el dueño puede romper esta piedra."
     worldguard-delete-failed: "&cWorldGuard no pudo eliminar la región."
     deleted: "&aProtección eliminada. &7Piedra devuelta."
+    stone-type-unavailable: "&eLa protección sigue activa. Pide al administrador que restaure el tipo {type} en stones.yml."
     stone-return-type-missing: "&eProtección eliminada, pero no se pudo devolver la piedra."
     gui-no-access: "&cNo puedes administrar esta protección."
     gui-access-lost: "&cYa no tienes acceso."

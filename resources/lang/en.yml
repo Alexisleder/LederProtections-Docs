@@ -112,7 +112,9 @@ messages:
     give-usage: "&cCorrect usage: /{label} give <player> <type> <amount>"
     give-sender: "&aGave &e{amount} &a{type} stone(s) to &e{player}&a."
     give-target: "&aReceived &e{amount} &a{type} protection stone(s)."
-    reload: "&aReloaded. &7Types: &f{types}"
+    reload: "&aReloaded. &7Types: &f{types} &8({ms} ms)"
+    invalid-yaml: "&cNo changes applied. Check {file} and the console."
+    stones-reload-failed: "&cCould not fully reload stones.yml. Check the console. &7Active types: &f{types}"
 
     # Rename protection
     rename-usage: "&cCorrect usage: /{label} rename [id] <new name>"
@@ -320,6 +322,7 @@ messages:
     break-not-owner: "&cOnly the owner can break this stone."
     worldguard-delete-failed: "&cWorldGuard could not delete the region."
     deleted: "&aProtection removed. &7Stone returned."
+    stone-type-unavailable: "&eProtection preserved. Ask an administrator to restore type {type} in stones.yml."
     stone-return-type-missing: "&eProtection removed, but the stone could not be returned."
     gui-no-access: "&cYou cannot manage this protection."
     gui-access-lost: "&cYou no longer have access."
