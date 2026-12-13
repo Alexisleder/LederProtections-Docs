@@ -1,5 +1,15 @@
 # LederProtections Changelog
 
+## LederProtections 1.6.2 | Shop and protection limits
+
+[Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Versioned defaults and examples](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
+
+- The shop checks global and per-type limits by default. Set `shop.prevent-purchase-at-limit` to `false` for gift purchases. Placement limits still apply.
+- Java and Bedrock recheck permissions, capacity and inventory space before payment. Price changes require confirmation again.
+- Stone types have separate placement controls and member and co-owner limits. Upgrades and transfers check the destination limits.
+- Startup fills in missing settings while preserving custom stone catalogs and menu layouts. Modified files are backed up.
+- Faster owner and stone counts, clearer shop messages and protection against overlapping teleport warmups.
+
 ## LederProtections 1.6.1 | Custom stones and safer configuration reloads
 
 **Stable release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)

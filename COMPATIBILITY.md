@@ -1,5 +1,9 @@
 # Compatibility
 
+## 1.6.2 verification
+
+Tested purchases, permission changes, placement and upgrades on Paper 26.3 with a Java client, Vault, EssentialsX and LuckPerms. Spigot 26.2 passed startup, reload and storage recovery tests. Geyser and Floodgate form tests used simulated responses. Mobile interaction remains unverified. [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2)
+
 ## Stable release 1.6.1
 
 [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)
