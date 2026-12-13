@@ -1,0 +1,50 @@
+# ============================================================
+# LederProtections - Piedras de protección / Protection stones
+# ============================================================
+#
+# ES: Este archivo define los tipos de piedras disponibles.
+# EN: This file defines the available protection stone types.
+#
+# ES: Cada sección corresponde al ID usado en comandos:
+# /lep give <jugador> <tipo> <cantidad>
+# EN: Each section corresponds to the ID used in commands:
+# /lep give <player> <type> <amount>
+#
+# ES: Los radios:
+# - radius-x: este/oeste
+# - radius-z: norte/sur
+# - radius-y: vertical, -1 = altura completa
+# EN: Radius values:
+# - radius-x: east/west
+# - radius-z: north/south
+# - radius-y: vertical, -1 = full height
+#
+# ES: Tamaño horizontal real = radius * 2 + 1
+# ============================================================
+
+stones:
+  "4":
+    display-name: "&f&lLeder&b&lProtections &8| &7Piedra &ax4"
+    material: "COAL_ORE"
+    radius-x: 4
+    radius-y: -1
+    radius-z: 4
+    permission: "lederprotections.stone.4"
+    max-protections: 1
+    economy:
+      price: 5000.0
+      shop-enabled: true
+    upgrade:
+      enabled: false
+
+    lore:
+      - "&8&m-----------------------------"
+      - "&7Protección pequeña para zonas iniciales."
+      - "&7Ideal para cofres, parcelas y casas pequeñas."
+      - ""
+      - "&fRadio: &a{radius_x} &7bloques"
+      - "&fÁrea: &a{size_x}x{size_z}"
+      - "&fPrecio: &a{price}"
+      - ""
+      - "&eColócala para crear una protección."
+      - "&8&m-----------------------------"

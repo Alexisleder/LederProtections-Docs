@@ -1,5 +1,9 @@
 # Compatibility
 
+## 1.6.1 verification
+
+Tested reloads and restarts on Paper 1.21.8, upgrades from 1.5.1 on Spigot 26.2 and from 1.6.0 on Paper 26.3. Paper 26.4 alpha build 58 passed startup, command and storage recovery checks. Support for 26.4 remains preliminary. [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1)
+
 ## Stable release 1.6.0
 
 [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)

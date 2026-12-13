@@ -1,5 +1,7 @@
 # LederProtections
 
+**Upcoming 1.6.1** | [Custom stones and safer reloads](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1) | [Configuration files](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.1)
+
 A configurable protection-stone plugin for Minecraft servers. LederProtections uses WorldGuard regions and adds player-friendly protection management, configurable access rules, roles, GUIs, optional economy features, holograms, diagnostics, and migration tools.
 
 **Stable release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)

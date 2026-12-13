@@ -1,5 +1,21 @@
 # LederProtections Changelog
 
+## Upcoming 1.6.1 | Custom stones and safer configuration reloads
+
+### Fixes
+
+- Administrators can keep a single protection stone or a custom catalog. Startup and `/lep reload` preserve deleted stone types, optional fields and comments in an existing `stones.yml`.
+- The configuration updater uses the previous bundled defaults to distinguish deleted keys from newly introduced settings. Missing configuration and translation keys can still inherit defaults in memory.
+- Breaking a protection stone now checks that its return item can be created before deleting the WorldGuard region. If its type is missing, the block and protection stay in place. The console identifies missing type IDs.
+- `/lep reload` checks configuration, translations, the stone catalog and both menu formats before applying changes. A rejected reload identifies the file and keeps the previous settings active. Successful reloads report the active stone count and elapsed time.
+- Stone validation catches duplicate IDs, invalid numbers and switches, and upgrade paths that lead back to smaller or equal tiers.
+
+### Updating
+
+Back up the plugin folder, stop the server, replace the JAR and restart. Check the console for missing stone types. Restore the original ID and material in `stones.yml` before removing an existing protection of that type.
+
+If a previous release already restored unwanted stones, remove them again after updating. For a single tier, set `max-protections: 1` on the retained stone and `upgrade.enabled: false`. Check limit overrides and administrator bypass when testing with staff accounts.
+
 ## LederProtections 1.6.0 — Native Bedrock menus and protection access
 
 **Stable release · 1.6.0** · [Download 1.6.0 on Modrinth](https://modrinth.com/plugin/lederprotections/version/5OH3VqHZ) · [Bedrock menus and protection access](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.0)
