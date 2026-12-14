@@ -1,8 +1,16 @@
 # LederProtections Changelog
 
-## LederProtections 1.6.2 | Shop and protection limits
+## LederProtections 1.6.2 | Menus, shop and protection limits
 
 [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Versioned defaults and examples](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
+
+### Protection menus
+
+- Open Area to preview the border or return home. Open Public settings directly from the protection menu to edit the listing and preview the visitor view.
+- The directory opens a compact card with the protection name, owner, size, category and description. Visits and favorites follow server settings. Moderation has its own staff panel.
+- Java and Bedrock share navigation and permission checks. Bedrock shows details in the form body. Previous default layouts migrate automatically. Check custom slot assignments after upgrading.
+
+### Shop and limits
 
 - The shop checks global and per-type limits by default. Set `shop.prevent-purchase-at-limit` to `false` for gift purchases. Placement limits still apply.
 - Java and Bedrock recheck permissions, capacity and inventory space before payment. Price changes require confirmation again.

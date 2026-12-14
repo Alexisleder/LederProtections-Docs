@@ -714,6 +714,21 @@ gui:
   # -----------------------------------------------------------------------------------------------
   # Specific protection main GUI
   # -----------------------------------------------------------------------------------------------
+  public-card:
+    publish: "&bListing settings"
+    publish-lore: ["&7Status: {visibility}", "&7Edit the profile and visitor settings."]
+    editor: "&8Listing | {name}"
+    preview: "&8Profile preview"
+    name: "&b&l{name}"
+    lore: ["&7Owner: &f{owner}", "&7Size: &f{size}", "&7Status: {visibility}"]
+    category: "&7Category: &f{category}"
+    visits: "&7Visits: &f{visits}"
+    add: "&eAdd to favorites"
+    remove: "&eRemove from favorites"
+    border: "&bShow or hide borders"
+    border-lore: ["&7Preview the protection boundaries."]
+    home: "&aTeleport"
+    home-lore: ["&7Go to this protection's home point."]
   main:
     public-title: "&8Public profile"
     public-back-lore: ["&7Return to the protection menu."]
@@ -1271,6 +1286,10 @@ gui:
       - "&7Return to the list you came from."
 
   public-settings:
+    preview-name: "&bPreview"
+    preview-lore: ["&7View the listing without changing its visibility."]
+    moderation-name: "&cModeration"
+    moderation-lore: ["&7Feature or hide this listing in the directory."]
     title: "&8Public profile &7| &f{name}"
     title-name: "&eTitle"
     title-lore:

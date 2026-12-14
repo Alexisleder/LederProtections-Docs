@@ -717,6 +717,21 @@ gui:
   # -----------------------------------------------------------------------------------------------
   # GUI principal de una protección específica
   # -----------------------------------------------------------------------------------------------
+  public-card:
+    publish: "&bPublicación"
+    publish-lore: ["&7Estado: {visibility}", "&7Edita el perfil y las opciones de visita."]
+    editor: "&8Publicación | {name}"
+    preview: "&8Vista previa del perfil"
+    name: "&b&l{name}"
+    lore: ["&7Dueño: &f{owner}", "&7Tamaño: &f{size}", "&7Estado: {visibility}"]
+    category: "&7Categoría: &f{category}"
+    visits: "&7Visitas: &f{visits}"
+    add: "&eAgregar a favoritos"
+    remove: "&eQuitar de favoritos"
+    border: "&bMostrar u ocultar bordes"
+    border-lore: ["&7Visualiza los límites de la protección."]
+    home: "&aTeletransportarse"
+    home-lore: ["&7Ir al punto de inicio de esta protección."]
   main:
     public-title: "&8Perfil público"
     public-back-lore: ["&7Volver al menú de la protección."]
@@ -1272,6 +1287,10 @@ gui:
       - "&7Regresa a la lista desde donde entraste."
 
   public-settings:
+    preview-name: "&bVista previa"
+    preview-lore: ["&7Ver la ficha sin cambiar su visibilidad."]
+    moderation-name: "&cModeración"
+    moderation-lore: ["&7Destacar u ocultar en el directorio."]
     title: "&8Perfil público &7| &f{name}"
     title-name: "&eTítulo"
     title-lore:
