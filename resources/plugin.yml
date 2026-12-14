@@ -1,5 +1,5 @@
 name: LederProtections
-version: '1.6.1'
+version: '1.6.2'
 main: com.alexisleder.lederprotections.LederProtections
 api-version: '1.21'
 author: AlexisLeder

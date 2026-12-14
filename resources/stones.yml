@@ -22,8 +22,16 @@
 # ES: Tamaño horizontal real = radius * 2 + 1
 # ============================================================
 
+# ES: enabled=false retira el tipo de tienda, mejoras y colocacion, conservando devoluciones.
+# EN: enabled=false retires the tier from sales, upgrades and placement while keeping returns.
+# ES: placement-enabled solo controla la colocacion. -1 = sin limite de miembros o coduenos.
+# EN: placement-enabled controls placement only. -1 = unlimited members or co-owners.
 stones:
   "4":
+    enabled: true
+    placement-enabled: true
+    max-members: -1
+    max-co-owners: -1
     display-name: "&f&lLeder&b&lProtections &8| &7Piedra &ax4"
     material: "COAL_ORE"
     radius-x: 4
@@ -51,6 +59,10 @@ stones:
       - "&8&m-----------------------------"
 
   "8":
+    enabled: true
+    placement-enabled: true
+    max-members: -1
+    max-co-owners: -1
     display-name: "&f&lLeder&b&lProtections &8| &7Piedra &bx8"
     material: "COPPER_ORE"
     radius-x: 8
@@ -78,6 +90,10 @@ stones:
       - "&8&m-----------------------------"
 
   "16":
+    enabled: true
+    placement-enabled: true
+    max-members: -1
+    max-co-owners: -1
     display-name: "&f&lLeder&b&lProtections &8| &7Piedra &fx16"
     material: "IRON_ORE"
     radius-x: 16
@@ -105,6 +121,10 @@ stones:
       - "&8&m-----------------------------"
 
   "32":
+    enabled: true
+    placement-enabled: true
+    max-members: -1
+    max-co-owners: -1
     display-name: "&f&lLeder&b&lProtections &8| &7Piedra &6x32"
     material: "GOLD_ORE"
     radius-x: 32
@@ -132,6 +152,10 @@ stones:
       - "&8&m-----------------------------"
 
   "64":
+    enabled: true
+    placement-enabled: true
+    max-members: -1
+    max-co-owners: -1
     display-name: "&f&lLeder&b&lProtections &8| &7Piedra &ax64"
     material: "EMERALD_ORE"
     radius-x: 64

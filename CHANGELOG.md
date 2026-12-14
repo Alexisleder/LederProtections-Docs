@@ -2,6 +2,8 @@
 
 ## LederProtections 1.6.2 | Member Invitations, Menus & Shop Limits
 
+**Stable release 1.6.2** | [Download 1.6.2 on Modrinth](https://modrinth.com/plugin/lederprotections/version/ZfVzsYP9)
+
 [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Versioned defaults and examples](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
 
 ### Member invitations and blocking
@@ -47,7 +49,7 @@ Back up your plugin folder, stop the server, replace the JAR and restart. Keep y
 
 ## LederProtections 1.6.1 | Custom stones and safer configuration reloads
 
-**Stable release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)
+**Release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe)
 
 ### Fixes
 

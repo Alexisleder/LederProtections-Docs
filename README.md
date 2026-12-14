@@ -1,8 +1,6 @@
 # LederProtections
 
-**1.6.2 preview** | [Member invitations, menus and shop limits](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
-
-**Stable release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe) | [Custom stones and safer reloads](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1) | [Configuration files](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.1)
+**Stable release 1.6.2** | [Download 1.6.2 on Modrinth](https://modrinth.com/plugin/lederprotections/version/ZfVzsYP9) | [Member invitations, menus and shop limits](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
 
 A configurable protection-stone plugin for Minecraft servers. LederProtections uses WorldGuard regions and adds player-friendly protection management, configurable access rules, roles, GUIs, optional economy features, holograms, diagnostics, and migration tools.
 
@@ -88,12 +86,12 @@ When reporting a problem, include the LederProtections version (`/lep version`),
 - [FAQ](https://github.com/Alexisleder/LederProtections-Docs/wiki/FAQ)
 - [Changelog](https://github.com/Alexisleder/LederProtections-Docs/wiki/Changelog)
 
-## 1.6.1 configuration and guides
+## 1.6.2 configuration and guides
 
-- [Downloadable defaults / Archivos de configuración](resources/v1.6.1/): config,
+- [Downloadable defaults / Archivos de configuración](resources/v1.6.2/): config,
   menus, stones, English/Spanish messages and plugin metadata reference.
-- [Menu examples](resources/v1.6.1/examples/): vanilla, heads and external model.
-- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1)
+- [Menu examples](resources/v1.6.2/examples/): vanilla, heads and external model.
+- [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2)
 - [GUI customization](https://github.com/Alexisleder/LederProtections-Docs/wiki/GUI-Themes)
 - [External packs](https://github.com/Alexisleder/LederProtections-Docs/wiki/External-Resource-Packs)
 

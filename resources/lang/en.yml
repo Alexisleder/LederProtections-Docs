@@ -126,6 +126,7 @@ messages:
     transfer-usage: "&cCorrect usage: /{label} transfer [id] <player>"
     transfer-not-found: "&cProtection not found: &e{id}"
     transfer-no-access: "&cOnly the owner can transfer this."
+    transfer-limit: "&cThe recipient has reached their protection limit."
     transfer-player-unknown: "&cPlayer not found: &e{player}&c."
     transfer-same-owner: "&e{player} &cis already the owner."
     transfer-worldguard-failed: "&cWorldGuard could not transfer the owner."
@@ -328,6 +329,9 @@ messages:
     gui-access-lost: "&cYou no longer have access."
     gui-world-missing: "&cWorld unavailable."
     invalid-stone-type: "&cInvalid protection stone."
+    owner-offline: "&cThe owner must be online to verify their permissions."
+    placement-disabled: "&cPlacement is disabled for this stone."
+    role-limit: "&cThis stone has reached its member or co-owner limit."
     global-limit-reached: "&cGlobal limit reached. &7{current}/{max}"
     limit-reached: "&cLimit for &f{type} &creached. Max: &f{max}"
 
@@ -431,6 +435,11 @@ messages:
       - "&eClick to go back."
 
     availability:
+      global-limit: "&cGlobal limit reached"
+      disabled: "&cPurchases disabled"
+      no-economy: "&cEconomy unavailable"
+      inventory-full: "&cInventory full"
+      purchase-only: "&ePurchase only, placement unavailable"
       available: "&aAvailable"
       no-permission: "&cNo permission"
       limit-reached: "&cLimit reached"
@@ -539,6 +548,7 @@ gui:
     enabled: "&aEnabled"
     disabled: "&cDisabled"
     unlimited: "&aUnlimited"
+    height-value: "Full"
     full-height: "Full height"
     back-name: "&eBack"
     back-lore:
@@ -704,6 +714,21 @@ gui:
   # -----------------------------------------------------------------------------------------------
   # Specific protection main GUI
   # -----------------------------------------------------------------------------------------------
+  public-card:
+    publish: "&bListing settings"
+    publish-lore: ["&7Status: {visibility}", "&7Edit the profile and visitor settings."]
+    editor: "&8Listing | {name}"
+    preview: "&8Profile preview"
+    name: "&b&l{name}"
+    lore: ["&7Owner: &f{owner}", "&7Size: &f{size}", "&7Status: {visibility}"]
+    category: "&7Category: &f{category}"
+    visits: "&7Visits: &f{visits}"
+    add: "&eAdd to favorites"
+    remove: "&eRemove from favorites"
+    border: "&bShow or hide borders"
+    border-lore: ["&7Preview the protection boundaries."]
+    home: "&aTeleport"
+    home-lore: ["&7Go to this protection's home point."]
   main:
     public-title: "&8Public profile"
     public-back-lore: ["&7Return to the protection menu."]
@@ -795,6 +820,8 @@ gui:
     empty-slot-lore:
       - "&7There is no stone available here."
 
+    buy-hint: "&eClick to buy."
+    unavailable-hint: "&8Purchase unavailable"
     item-extra-lore:
       - "&8&m-----------------------------"
       - "&fPrice: &a{cost}"
@@ -803,7 +830,7 @@ gui:
       - "&fType limit: &e{current_type}&7/&e{max_type}"
       - "&fGlobal limit: &e{current_global}&7/&e{max_global}"
       - ""
-      - "&eClick to buy."
+      - "{purchase_hint}"
 
     confirm-name: "&a&lConfirm purchase"
     confirm-lore:
@@ -821,6 +848,11 @@ gui:
       - "&eClick to go back."
 
     availability:
+      global-limit: "&cGlobal limit reached"
+      disabled: "&cPurchases disabled"
+      no-economy: "&cEconomy unavailable"
+      inventory-full: "&cInventory full"
+      purchase-only: "&ePurchase only, placement unavailable"
       available: "&aAvailable"
       no-permission: "&cNo permission"
       limit-reached: "&cLimit reached"
@@ -848,6 +880,8 @@ gui:
       - "&7Height: &b{next_height}"
       - ""
       - "&7Upgrade cost: &a{cost}"
+      - "&7Remaining balance: &a{remaining}"
+      - "&7Members: &f{members}"
       - ""
       - "&8The new area must be free."
     cancel-name: "&c&lCancel"
@@ -918,7 +952,7 @@ gui:
     title: "&8Members menu"
     instructions-name: "&eInstructions"
     instructions-lore:
-      - "&7Add players using commands."
+      - "&7Use Invite member or the command."
       - ""
       - "&f/lep member add <player>"
       - "&f/lep coowner add <player>"
@@ -977,7 +1011,7 @@ gui:
     title: "&8Blocked players menu"
     instructions-name: "&eInstructions"
     instructions-lore:
-      - "&7Block players using commands."
+      - "&7Use Block player or the command."
       - ""
       - "&f/lep block add <player>"
       - "&f/lep block remove <player>"
@@ -1252,6 +1286,10 @@ gui:
       - "&7Return to the list you came from."
 
   public-settings:
+    preview-name: "&bPreview"
+    preview-lore: ["&7View the listing without changing its visibility."]
+    moderation-name: "&cModeration"
+    moderation-lore: ["&7Feature or hide this listing in the directory."]
     title: "&8Public profile &7| &f{name}"
     title-name: "&eTitle"
     title-lore:
@@ -1563,3 +1601,34 @@ access:
   profile: Edit public profile
   remove-lore: ["&7{role}", "&eRight-click to remove access"]
   remove-help: ["&7Right-click a member to remove access."]
+
+invites:
+  add: "&aInvite member"
+  block: "&cBlock player"
+  title: "Protection invitation"
+  request: "&e{player} &finvited you to &b{id}&f. Respond within 2 minutes."
+  sent: "&aInvitation sent to {player}. Both players must be online."
+  accept: "&a[Accept]"
+  decline: "&c[Decline]"
+  declined: "&7You declined the invitation."
+  refused: "&e{player} declined your invitation."
+  expired: "&cThis invitation or request is no longer valid."
+  busy: "&eAlready invited or rate limit reached. Try again later."
+  unavailable: "&cThat player is unavailable for this action."
+  blocked: "&cUnblock the player before inviting them."
+  denied: "&cYou do not have permission."
+  empty: "&7No eligible players online."
+  prev: "&ePrevious"
+  next: "&eNext"
+  back: "&eBack"
+  close: "&cClose"
+  search: "&eFind online player"
+  prompt: "&e[Click to type the player name]"
+  send: "&aSend invitation"
+  cancel: "&eCancel"
+  warning: "&cThey will lose their roles in this protection."
+  consent: "&7Access requires their acceptance."
+  add-lore:
+    - "&7Select an online player."
+  block-lore:
+    - "&7Select an online player."

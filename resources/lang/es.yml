@@ -126,6 +126,7 @@ messages:
     transfer-usage: "&cUso correcto: /{label} transfer [id] <jugador>"
     transfer-not-found: "&cProtección no encontrada: &e{id}"
     transfer-no-access: "&cSolo el dueño puede transferir."
+    transfer-limit: "&cEl destinatario ha alcanzado su límite de protecciones."
     transfer-player-unknown: "&cJugador no encontrado: &e{player}&c."
     transfer-same-owner: "&e{player} &cya es el dueño."
     transfer-worldguard-failed: "&cWorldGuard no pudo transferir el dueño."
@@ -328,6 +329,9 @@ messages:
     gui-access-lost: "&cYa no tienes acceso."
     gui-world-missing: "&cMundo no disponible."
     invalid-stone-type: "&cPiedra inválida."
+    owner-offline: "&cEl propietario debe estar conectado para verificar sus permisos."
+    placement-disabled: "&cEsta piedra tiene la colocación desactivada."
+    role-limit: "&cSe ha alcanzado el límite de miembros o codueños de esta piedra."
     global-limit-reached: "&cLímite global alcanzado. &7{current}/{max}"
     limit-reached: "&cLímite de &f{type} &calcanzado. Máx: &f{max}"
 
@@ -415,7 +419,7 @@ messages:
       - "&fLímite tipo: &e{current_type}&7/&e{max_type}"
       - "&fLímite global: &e{current_global}&7/&e{max_global}"
       - ""
-      - "&eClick para comprar."
+      - "{purchase_hint}"
 
     confirm-name: "&a&lConfirmar compra"
     confirm-lore:
@@ -433,6 +437,11 @@ messages:
       - "&eClick para volver."
 
     availability:
+      global-limit: "&cLímite global alcanzado"
+      disabled: "&cCompras desactivadas"
+      no-economy: "&cEconomía no disponible"
+      inventory-full: "&cInventario lleno"
+      purchase-only: "&ePuedes comprar, pero no colocar"
       available: "&aDisponible"
       no-permission: "&cSin permiso"
       limit-reached: "&cLímite alcanzado"
@@ -542,6 +551,7 @@ gui:
     enabled: "&aActivado"
     disabled: "&cDesactivado"
     unlimited: "&aIlimitado"
+    height-value: "Completa"
     full-height: "Altura completa"
     back-name: "&eVolver"
     back-lore:
@@ -707,6 +717,21 @@ gui:
   # -----------------------------------------------------------------------------------------------
   # GUI principal de una protección específica
   # -----------------------------------------------------------------------------------------------
+  public-card:
+    publish: "&bPublicación"
+    publish-lore: ["&7Estado: {visibility}", "&7Edita el perfil y las opciones de visita."]
+    editor: "&8Publicación | {name}"
+    preview: "&8Vista previa del perfil"
+    name: "&b&l{name}"
+    lore: ["&7Dueño: &f{owner}", "&7Tamaño: &f{size}", "&7Estado: {visibility}"]
+    category: "&7Categoría: &f{category}"
+    visits: "&7Visitas: &f{visits}"
+    add: "&eAgregar a favoritos"
+    remove: "&eQuitar de favoritos"
+    border: "&bMostrar u ocultar bordes"
+    border-lore: ["&7Visualiza los límites de la protección."]
+    home: "&aTeletransportarse"
+    home-lore: ["&7Ir al punto de inicio de esta protección."]
   main:
     public-title: "&8Perfil público"
     public-back-lore: ["&7Volver al menú de la protección."]
@@ -798,6 +823,8 @@ gui:
     empty-slot-lore:
       - "&7No hay una piedra disponible aquí."
 
+    buy-hint: "&eClick para comprar."
+    unavailable-hint: "&8Compra no disponible"
     item-extra-lore:
       - "&8&m-----------------------------"
       - "&fPrecio: &a{cost}"
@@ -806,7 +833,7 @@ gui:
       - "&fLímite tipo: &e{current_type}&7/&e{max_type}"
       - "&fLímite global: &e{current_global}&7/&e{max_global}"
       - ""
-      - "&eClick para comprar."
+      - "{purchase_hint}"
 
     confirm-name: "&a&lConfirmar compra"
     confirm-lore:
@@ -824,6 +851,11 @@ gui:
       - "&eClick para volver."
 
     availability:
+      global-limit: "&cLímite global alcanzado"
+      disabled: "&cCompras desactivadas"
+      no-economy: "&cEconomía no disponible"
+      inventory-full: "&cInventario lleno"
+      purchase-only: "&ePuedes comprar, pero no colocar"
       available: "&aDisponible"
       no-permission: "&cSin permiso"
       limit-reached: "&cLímite alcanzado"
@@ -849,6 +881,8 @@ gui:
       - "&7Altura: &b{next_height}"
       - ""
       - "&7Costo de mejora: &a{cost}"
+      - "&7Saldo restante: &a{remaining}"
+      - "&7Miembros: &f{members}"
       - ""
       - "&8La zona nueva debe estar libre."
     cancel-name: "&c&lCancelar"
@@ -919,7 +953,7 @@ gui:
     title: "&8Menú de miembros"
     instructions-name: "&eInstrucciones"
     instructions-lore:
-      - "&7Agrega jugadores con comandos."
+      - "&7Usa Invitar miembro o el comando."
       - ""
       - "&f/lep member add <jugador>"
       - "&f/lep coowner add <jugador>"
@@ -978,7 +1012,7 @@ gui:
     title: "&8Menú de bloqueados"
     instructions-name: "&eInstrucciones"
     instructions-lore:
-      - "&7Bloquea jugadores con comandos."
+      - "&7Usa Bloquear jugador o el comando."
       - ""
       - "&f/lep block add <jugador>"
       - "&f/lep block remove <jugador>"
@@ -1253,6 +1287,10 @@ gui:
       - "&7Regresa a la lista desde donde entraste."
 
   public-settings:
+    preview-name: "&bVista previa"
+    preview-lore: ["&7Ver la ficha sin cambiar su visibilidad."]
+    moderation-name: "&cModeración"
+    moderation-lore: ["&7Destacar u ocultar en el directorio."]
     title: "&8Perfil público &7| &f{name}"
     title-name: "&eTítulo"
     title-lore:
@@ -1564,3 +1602,34 @@ access:
   profile: Editar perfil público
   remove-lore: ["&7{role}", "&eClic derecho para retirar acceso"]
   remove-help: ["&7Puedes retirar miembros con clic derecho."]
+
+invites:
+  add: "&aInvitar miembro"
+  block: "&cBloquear jugador"
+  title: "Invitación a una protección"
+  request: "&e{player} &fte invita a su protección &b{id}&f. Tienes 2 minutos para responder."
+  sent: "&aInvitación enviada a {player}. Ambos deben seguir conectados."
+  accept: "&a[Aceptar]"
+  decline: "&c[Rechazar]"
+  declined: "&7Rechazaste la invitación."
+  refused: "&e{player} rechazó tu invitación."
+  expired: "&cLa invitación o solicitud ya no es válida."
+  busy: "&eYa hay una invitación pendiente o se alcanzó el límite. Intenta más tarde."
+  unavailable: "&cEse jugador no está disponible para esta acción."
+  blocked: "&cDesbloquea al jugador antes de invitarlo."
+  denied: "&cNo tienes permiso."
+  empty: "&7No hay jugadores disponibles."
+  prev: "&eAnterior"
+  next: "&eSiguiente"
+  back: "&eVolver"
+  close: "&cCerrar"
+  search: "&eBuscar jugador conectado"
+  prompt: "&e[Clic para escribir el nombre del jugador]"
+  send: "&aEnviar invitación"
+  cancel: "&eCancelar"
+  warning: "&cPerderá sus roles en esta protección."
+  consent: "&7Debe aceptar para obtener acceso."
+  add-lore:
+    - "&7Elige un jugador conectado."
+  block-lore:
+    - "&7Elige un jugador conectado."

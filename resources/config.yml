@@ -615,6 +615,15 @@ shop:
   # EN: Allows buying stones from the GUI.
   buy-enabled: true
 
+  # ES: Bloquea compras al alcanzar el limite global o por tipo. Solo cuentan protecciones colocadas.
+  # EN: Block purchases at the global or type cap. Only placed protections count.
+  prevent-purchase-at-limit: true
+  # ES: Ocultar opciones sin permiso o con limite alcanzado.
+  # EN: Hide entries without permission or at capacity.
+  hide-locked-stones: false
+  hide-limit-reached-stones: false
+
+
   # ES: Permite abrir la tienda por comando.
   # EN: Allows opening the shop from command.
   command-enabled: true
@@ -624,6 +633,12 @@ shop:
   admin-bypass-cost: false
 
 upgrades:
+  # ES: Comprobar permiso y limite del tipo destino para el propietario. El total no cambia.
+  # EN: Check the owner's target permission and type cap. Global count stays the same.
+  require-target-permission: true
+  respect-target-limits: true
+  require-confirmation: true
+
   # ES: Activa o desactiva el sistema de mejoras.
   # EN: Enables or disables protection upgrades.
   enabled: true
