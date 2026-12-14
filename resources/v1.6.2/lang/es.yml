@@ -953,7 +953,7 @@ gui:
     title: "&8Menú de miembros"
     instructions-name: "&eInstrucciones"
     instructions-lore:
-      - "&7Agrega jugadores con comandos."
+      - "&7Usa Invitar miembro o el comando."
       - ""
       - "&f/lep member add <jugador>"
       - "&f/lep coowner add <jugador>"
@@ -1012,7 +1012,7 @@ gui:
     title: "&8Menú de bloqueados"
     instructions-name: "&eInstrucciones"
     instructions-lore:
-      - "&7Bloquea jugadores con comandos."
+      - "&7Usa Bloquear jugador o el comando."
       - ""
       - "&f/lep block add <jugador>"
       - "&f/lep block remove <jugador>"
@@ -1602,3 +1602,34 @@ access:
   profile: Editar perfil público
   remove-lore: ["&7{role}", "&eClic derecho para retirar acceso"]
   remove-help: ["&7Puedes retirar miembros con clic derecho."]
+
+invites:
+  add: "&aInvitar miembro"
+  block: "&cBloquear jugador"
+  title: "Invitación a una protección"
+  request: "&e{player} &fte invita a su protección &b{id}&f. Tienes 2 minutos para responder."
+  sent: "&aInvitación enviada a {player}. Ambos deben seguir conectados."
+  accept: "&a[Aceptar]"
+  decline: "&c[Rechazar]"
+  declined: "&7Rechazaste la invitación."
+  refused: "&e{player} rechazó tu invitación."
+  expired: "&cLa invitación o solicitud ya no es válida."
+  busy: "&eYa hay una invitación pendiente o se alcanzó el límite. Intenta más tarde."
+  unavailable: "&cEse jugador no está disponible para esta acción."
+  blocked: "&cDesbloquea al jugador antes de invitarlo."
+  denied: "&cNo tienes permiso."
+  empty: "&7No hay jugadores disponibles."
+  prev: "&eAnterior"
+  next: "&eSiguiente"
+  back: "&eVolver"
+  close: "&cCerrar"
+  search: "&eBuscar jugador conectado"
+  prompt: "&e[Clic para escribir el nombre del jugador]"
+  send: "&aEnviar invitación"
+  cancel: "&eCancelar"
+  warning: "&cPerderá sus roles en esta protección."
+  consent: "&7Debe aceptar para obtener acceso."
+  add-lore:
+    - "&7Elige un jugador conectado."
+  block-lore:
+    - "&7Elige un jugador conectado."

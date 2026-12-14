@@ -952,7 +952,7 @@ gui:
     title: "&8Members menu"
     instructions-name: "&eInstructions"
     instructions-lore:
-      - "&7Add players using commands."
+      - "&7Use Invite member or the command."
       - ""
       - "&f/lep member add <player>"
       - "&f/lep coowner add <player>"
@@ -1011,7 +1011,7 @@ gui:
     title: "&8Blocked players menu"
     instructions-name: "&eInstructions"
     instructions-lore:
-      - "&7Block players using commands."
+      - "&7Use Block player or the command."
       - ""
       - "&f/lep block add <player>"
       - "&f/lep block remove <player>"
@@ -1601,3 +1601,34 @@ access:
   profile: Edit public profile
   remove-lore: ["&7{role}", "&eRight-click to remove access"]
   remove-help: ["&7Right-click a member to remove access."]
+
+invites:
+  add: "&aInvite member"
+  block: "&cBlock player"
+  title: "Protection invitation"
+  request: "&e{player} &finvited you to &b{id}&f. Respond within 2 minutes."
+  sent: "&aInvitation sent to {player}. Both players must be online."
+  accept: "&a[Accept]"
+  decline: "&c[Decline]"
+  declined: "&7You declined the invitation."
+  refused: "&e{player} declined your invitation."
+  expired: "&cThis invitation or request is no longer valid."
+  busy: "&eAlready invited or rate limit reached. Try again later."
+  unavailable: "&cThat player is unavailable for this action."
+  blocked: "&cUnblock the player before inviting them."
+  denied: "&cYou do not have permission."
+  empty: "&7No eligible players online."
+  prev: "&ePrevious"
+  next: "&eNext"
+  back: "&eBack"
+  close: "&cClose"
+  search: "&eFind online player"
+  prompt: "&e[Click to type the player name]"
+  send: "&aSend invitation"
+  cancel: "&eCancel"
+  warning: "&cThey will lose their roles in this protection."
+  consent: "&7Access requires their acceptance."
+  add-lore:
+    - "&7Select an online player."
+  block-lore:
+    - "&7Select an online player."

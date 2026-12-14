@@ -43,6 +43,8 @@ menus:
     title: ""
     fallback-title: ""
     buttons:
+      add-player:
+        slots: [49]
       instructions:
         slots: [4]
       previous-page:
@@ -218,6 +220,8 @@ menus:
     title: ""
     fallback-title: ""
     buttons:
+      add-player:
+        slots: [49]
       instructions:
         slots: [4]
       previous-page:
@@ -445,3 +449,32 @@ menus:
         slots: [29]
       close:
         slots: [33]
+  player-picker:
+    rows: 6
+    title: ""
+    fallback-title: ""
+    buttons:
+      info:
+        slots: [4]
+      previous-page:
+        slots: [45]
+      back:
+        slots: [47]
+      search:
+        slots: [49]
+      close:
+        slots: [51]
+      next-page:
+        slots: [53]
+    content-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  player-picker-confirm:
+    rows: 3
+    title: ""
+    fallback-title: ""
+    buttons:
+      target:
+        slots: [13]
+      confirm:
+        slots: [11]
+      cancel:
+        slots: [15]

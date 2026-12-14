@@ -1,6 +1,6 @@
 # LederProtections
 
-**1.6.2 preview** | [Shop and protection limits](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
+**1.6.2 preview** | [Member invitations, menus and shop limits](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
 
 **Stable release 1.6.1** | [Download 1.6.1 on Modrinth](https://modrinth.com/plugin/lederprotections/version/CUzJcsZe) | [Custom stones and safer reloads](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.1) | [Configuration files](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.1)
 
