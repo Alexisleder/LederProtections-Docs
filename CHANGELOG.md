@@ -1,8 +1,8 @@
 # LederProtections Changelog
 
-## 1.6.3 preview | Protection integrity and directory performance
+## LederProtections 1.6.3 | Protection integrity and directory performance
 
-**1.6.3 preview / Vista previa** | [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.3) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.3)
+**Stable release 1.6.3** | [Download 1.6.3 on Modrinth](https://modrinth.com/plugin/lederprotections/version/GhKSGjF7) | [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.3) | [Configuration files / Configuraciones](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.3)
 
 ### Protection and recovery
 
@@ -36,7 +36,7 @@ Keep `public-protections.pending/` with `public-protections.yml` in all future b
 
 ## LederProtections 1.6.2 | Member Invitations, Menus & Shop Limits
 
-**Stable release 1.6.2** | [Download 1.6.2 on Modrinth](https://modrinth.com/plugin/lederprotections/version/ZfVzsYP9)
+**Previous release 1.6.2** | [Download 1.6.2 on Modrinth](https://modrinth.com/plugin/lederprotections/version/ZfVzsYP9)
 
 [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.2) | [Versioned defaults and examples](https://github.com/Alexisleder/LederProtections-Docs/tree/main/resources/v1.6.2)
 

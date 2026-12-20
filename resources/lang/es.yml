@@ -401,7 +401,7 @@ messages:
       - "&fPiedras disponibles: &b{types}"
       - "&fTu balance: &a{balance}"
       - ""
-      - "&eClick en una piedra para comprar."
+      - "&eClic en una piedra para comprar."
 
     close-name: "&c&lCerrar"
     close-lore:
@@ -428,13 +428,13 @@ messages:
       - "&fPrecio: &a{cost}"
       - "&fTu balance: &e{balance}"
       - ""
-      - "&eClick para confirmar."
+      - "&eClic para confirmar."
 
     cancel-name: "&c&lCancelar"
     cancel-lore:
       - "&7No se realizará ningún cobro."
       - ""
-      - "&eClick para volver."
+      - "&eClic para volver."
 
     availability:
       global-limit: "&cLímite global alcanzado"
@@ -506,7 +506,7 @@ messages:
     saved: "&aPerfil público actualizado."
     favorite-added: "&aProtección agregada a favoritos."
     favorite-removed: "&eProtección eliminada de favoritos."
-    favorite-unavailable: "&cEsta protección ya no puede marcarse como favorita."
+    favorite-unavailable: "&cNo se pudo cambiar el favorito. Inténtalo de nuevo."
     visit-point-unsafe: "&cDebes estar en una posición segura dentro de la protección."
     teleport-already-pending: "&cYa tienes una visita pendiente."
     teleport-warmup: "&eTeletransporte en &f{seconds} &esegundos. No te muevas ni recibas daño."
@@ -584,8 +584,8 @@ gui:
       - "&7Protecciones disponibles: &f{count}"
       - "&7Página: &f{page}/{pages}"
       - ""
-      - "&fClick izquierdo: &7Teletransportarte"
-      - "&fClick derecho: &7Administrar"
+      - "&fClic izquierdo: &7Teletransportarte"
+      - "&fClic derecho: &7Administrar"
     protection-name: "&f{name}"
     protection-lore:
       - "&7Rol: {role}"
@@ -594,8 +594,8 @@ gui:
       - "&7Ubicación: &f{x}, {y}, {z}"
       - "&7Tamaño: &f{size_x} x {size_y} x {size_z}"
       - ""
-      - "&fClick izquierdo: &7Teletransportarte"
-      - "&fClick derecho: &7Administrar"
+      - "&fClic izquierdo: &7Teletransportarte"
+      - "&fClic derecho: &7Administrar"
     role-owner: "&aDueño"
     role-coowner: "&eCodueño"
     role-member: "&bMiembro"
@@ -617,26 +617,26 @@ gui:
     directory-lore:
       - "&7Explora lugares públicos de otros jugadores."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     shop-name: "&b&lTienda de protecciones"
     shop-lore:
       - "&7Compra nuevas piedras de protección"
       - "&7directamente desde el menú."
       - ""
-      - "&eClick para abrir la tienda."
+      - "&eClic para abrir la tienda."
     notifications-enabled-name: "&aAvisos activados"
     notifications-enabled-lore:
       - "&7Verás un aviso al entrar o salir"
       - "&7de una protección."
       - ""
-      - "&eClick para desactivar."
+      - "&eClic para desactivar."
 
     notifications-disabled-name: "&7Avisos desactivados"
     notifications-disabled-lore:
       - "&7No verás avisos al entrar o salir"
       - "&7de protecciones."
       - ""
-      - "&eClick para activar."
+      - "&eClic para activar."
 
   # -----------------------------------------------------------------------------------------------
   # /lep admin: navegador administrativo global de protecciones
@@ -683,8 +683,8 @@ gui:
       - "&7Miembros: &f{members}"
       - "&7Bloqueados: &f{blocked}"
       - ""
-      - "&fClick izquierdo: &7Teletransportarte"
-      - "&fClick derecho: &7Administrar &8(admin)"
+      - "&fClic izquierdo: &7Teletransportarte"
+      - "&fClic derecho: &7Administrar &8(admin)"
     empty-slot-name: "&7Espacio vacío"
     empty-slot-lore:
       - "&8Sin protección."
@@ -702,17 +702,17 @@ gui:
     sort-lore:
       - "&7Orden actual: &f{sort}"
       - ""
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     clear-filter-name: "&cLimpiar filtros"
     clear-filter-lore:
       - "&7Quita búsqueda, dueño, mundo"
       - "&7y tipo de la vista actual."
       - ""
-      - "&eClick para limpiar."
+      - "&eClic para limpiar."
     player-list-lore:
       - "&7Volver al menú normal de jugador."
       - ""
-      - "&eClick para abrir /p."
+      - "&eClic para abrir /p."
 
   # -----------------------------------------------------------------------------------------------
   # GUI principal de una protección específica
@@ -760,18 +760,18 @@ gui:
     visit-lore:
       - "&7Estado: {state}"
       - ""
-      - "&eClick para teletransportarte."
+      - "&eClic para teletransportarte."
     favorite-name: "&eFavorito"
     favorite-lore:
       - "&7Estado: {state}"
       - ""
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     public-settings-name: "&aEditar perfil público"
     public-settings-lore:
       - "&7Configura icono, descripción, categoría,"
       - "&7visitas, holograma y mensaje de bienvenida."
       - ""
-      - "&eClick para editar."
+      - "&eClic para editar."
     my-protections-name: "&aMis protecciones"
     my-protections-lore:
       - "&7Abre tu lista de protecciones."
@@ -783,14 +783,14 @@ gui:
       - "&7Administra miembros, reglas"
       - "&7y permisos de codueños."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
 
     upgrade-name: "&aMejorar protección"
     upgrade-lore:
       - "&7Amplía el tamaño de esta protección"
       - "&7usando la siguiente piedra configurada."
       - ""
-      - "&eClick para ver la mejora."
+      - "&eClic para ver la mejora."
     back-name: "&eVolver"
     back-lore:
       - "&7Regresa a la lista desde donde entraste."
@@ -813,7 +813,7 @@ gui:
       - "&fPiedras disponibles: &b{types}"
       - "&fTu balance: &a{balance}"
       - ""
-      - "&eClick en una piedra para comprar."
+      - "&eClic en una piedra para comprar."
 
     close-name: "&c&lCerrar"
     close-lore:
@@ -823,7 +823,7 @@ gui:
     empty-slot-lore:
       - "&7No hay una piedra disponible aquí."
 
-    buy-hint: "&eClick para comprar."
+    buy-hint: "&eClic para comprar."
     unavailable-hint: "&8Compra no disponible"
     item-extra-lore:
       - "&8&m-----------------------------"
@@ -842,13 +842,13 @@ gui:
       - "&fPrecio: &a{cost}"
       - "&fTu balance: &e{balance}"
       - ""
-      - "&eClick para confirmar."
+      - "&eClic para confirmar."
 
     cancel-name: "&c&lCancelar"
     cancel-lore:
       - "&7No se realizará ningún cobro."
       - ""
-      - "&eClick para volver."
+      - "&eClic para volver."
 
     availability:
       global-limit: "&cLímite global alcanzado"
@@ -870,7 +870,7 @@ gui:
       - "&7Mejora: &f{current} &7→ &f{next}"
       - "&7Costo: &a{cost}"
       - ""
-      - "&eClick para confirmar."
+      - "&eClic para confirmar."
     info-name: "&b{current} &7→ &a{next}"
     info-lore:
       - "&7Tipo actual: &f{current}"
@@ -889,7 +889,7 @@ gui:
     cancel-lore:
       - "&7No se aplicará ningún cambio."
       - ""
-      - "&eClick para volver."
+      - "&eClic para volver."
 
 
   # -----------------------------------------------------------------------------------------------
@@ -902,37 +902,37 @@ gui:
       - "&7Ver y administrar miembros"
       - "&7y codueños."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     flags-name: "&6Reglas"
     flags-lore:
       - "&7Administra reglas propias"
       - "&7de esta protección."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     environment-name: "&2Entorno"
     environment-lore:
       - "&7Administra reglas de entorno"
       - "&7de esta protección."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     coowner-settings-name: "&ePermisos de codueños"
     coowner-settings-lore:
       - "&7Define qué pueden hacer"
       - "&7los codueños."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     blocked-name: "&cBloqueados"
     blocked-lore:
       - "&7Ver y administrar jugadores"
       - "&7bloqueados de esta protección."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     upgrade-name: "&aMejorar protección"
     upgrade-lore:
       - "&7Amplía el tamaño de esta protección"
       - "&7usando la siguiente piedra configurada."
       - ""
-      - "&eClick para ver la mejora."
+      - "&eClic para ver la mejora."
     upgrade-unavailable-name: "&7Mejora no disponible"
     upgrade-unavailable-lore:
       - "&7Esta protección no puede"
@@ -959,14 +959,14 @@ gui:
       - "&f/lep coowner add <jugador>"
       - ""
       - "&7Gestiona desde esta GUI:"
-      - "&fClick izquierdo: &7Cambiar rango"
-      - "&fClick derecho: &7Eliminar"
+      - "&fClic izquierdo: &7Cambiar rango"
+      - "&fClic derecho: &7Eliminar"
     player-name: "&f{player}"
     player-lore:
       - "&7Rol: {role}"
       - ""
-      - "&fClick izquierdo: &7Cambiar rango"
-      - "&fClick derecho: &7Eliminar"
+      - "&fClic izquierdo: &7Cambiar rango"
+      - "&fClic derecho: &7Eliminar"
     role-member: "&bMiembro"
     role-coowner: "&eCodueño"
     empty-slot-name: "&7Espacio vacío"
@@ -992,12 +992,12 @@ gui:
       - "&7Protección: &f{protection}"
       - "&7Eliminar a &f{player}&7."
       - ""
-      - "&aClick para confirmar."
+      - "&aClic para confirmar."
     cancel-name: "&cCancelar"
     cancel-lore:
       - "&7No eliminar a &f{player}&7."
       - ""
-      - "&cClick para cancelar."
+      - "&cClic para cancelar."
     target-name: "&f{player}"
     target-lore:
       - "&7Rol actual: {role}"
@@ -1018,12 +1018,12 @@ gui:
       - "&f/lep block remove <jugador>"
       - ""
       - "&7Gestiona desde esta GUI:"
-      - "&fClick derecho: &7Desbloquear"
+      - "&fClic derecho: &7Desbloquear"
     player-name: "&f{player}"
     player-lore:
       - "&7Estado: &cBloqueado"
       - ""
-      - "&fClick derecho: &7Desbloquear"
+      - "&fClic derecho: &7Desbloquear"
     empty-slot-name: "&7Espacio vacío"
     empty-slot-lore:
       - "&8Sin jugador bloqueado."
@@ -1047,12 +1047,12 @@ gui:
       - "&7Protección: &f{protection}"
       - "&7Desbloquear a &f{player}&7."
       - ""
-      - "&aClick para confirmar."
+      - "&aClic para confirmar."
     cancel-name: "&cCancelar"
     cancel-lore:
       - "&7Mantener bloqueado a &f{player}&7."
       - ""
-      - "&cClick para cancelar."
+      - "&cClic para cancelar."
     target-name: "&f{player}"
     target-lore:
       - "&7Estado actual: &cBloqueado"
@@ -1075,14 +1075,14 @@ gui:
       - "&7las reglas de la protección."
       - ""
       - "&7Estado: {state}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     manage-members-name: "&bAdministrar miembros"
     manage-members-lore:
       - "&7Permite que codueños agreguen"
       - "&7o quiten miembros normales."
       - ""
       - "&7Estado: {state}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     back-name: "&eVolver"
     back-lore:
       - "&7Regresa a gestión."
@@ -1100,25 +1100,25 @@ gui:
       - "&7Configura permisos para"
       - "&7jugadores sin acceso."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     member-name: "&bMiembros"
     member-lore:
       - "&7Configura permisos para"
       - "&7miembros de la protección."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     coowner-name: "&6Codueños"
     coowner-lore:
       - "&7Configura permisos para"
       - "&7codueños de la protección."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     blocked-name: "&cBloqueados"
     blocked-lore:
       - "&7Configura restricciones para"
       - "&7jugadores bloqueados."
       - ""
-      - "&eClick para abrir."
+      - "&eClic para abrir."
     back-name: "&eVolver"
     back-lore:
       - "&7Regresa a gestión."
@@ -1133,7 +1133,7 @@ gui:
     next-name: "&ePágina siguiente"
     title: "&8Menú de reglas"
     category-name: "&b{category} &7{selected}"
-    category-lore: ["&7Click para ver esta categoría."]
+    category-lore: ["&7Clic para ver esta categoría."]
     icon-lore: ["&7{description}", "&7Usa el botón de abajo para cambiar el estado."]
     allowed-label: "&aPermitido ✓"
     denied-label: "&cBloqueado ✕"
@@ -1161,7 +1161,7 @@ gui:
       - "&7Quita todas las reglas"
       - "&7personalizadas de &f{role}&7."
       - ""
-      - "&eClick para continuar."
+      - "&eClic para continuar."
     reset-empty-lore:
       - "&7Este rol no tiene reglas"
       - "&7personalizadas."
@@ -1181,13 +1181,13 @@ gui:
       - "&7Protección: &f{protection}"
       - "&7Restablecer reglas de &f{role}&7."
       - ""
-      - "&aClick para confirmar."
+      - "&aClic para confirmar."
     cancel-name: "&cCancelar"
     cancel-lore:
       - "&7Mantener las reglas actuales"
       - "&7de &f{role}&7."
       - ""
-      - "&cClick para cancelar."
+      - "&cClic para cancelar."
     target-name: "&f{role}"
     target-lore:
       - "&7Se eliminarán todas las reglas"
@@ -1234,7 +1234,7 @@ gui:
     profile-lore:
       - "&7{description}"
       - ""
-      - "&eClick para abrir este perfil."
+      - "&eClic para abrir este perfil."
 
   flags-profile:
     title: "&8{profile}"
@@ -1245,7 +1245,7 @@ gui:
       - "&7Descripción:"
       - "&f{description}"
       - ""
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
       - "&8Permitido → Bloqueado → Por defecto"
 
   directory:
@@ -1260,28 +1260,42 @@ gui:
       - ""
       - "&f{description}"
       - ""
-      - "&eClick izquierdo: &7ver información"
-      - "&eClick derecho: &7cambiar favorito"
+      - "&eClic izquierdo: &7ver información"
+      - "&eClic derecho: &7cambiar favorito"
       - "&8ID: {id}"
+    entry-basic-lore:
+      - "&7Dueño: &f{owner}"
+      - "&7Categoría: &f{category}"
+      - "&7Visibilidad: {visibility}"
+      - "&7Visitas: &f{visits}"
+      - ""
+      - "&f{description}"
+      - ""
+      - "&eClic izquierdo: &7ver información"
+      - "&8ID: {id}"
+    reset-name: "&eLimpiar filtros"
+    reset-lore:
+      - "&7No hay resultados con estos filtros."
+      - "&fVer todas las protecciones públicas."
     empty-name: "&7Sin resultados"
     empty-lore:
       - "&7No hay protecciones que coincidan."
     search-name: "&eBuscar"
     search-lore:
       - "&7Búsqueda actual: &f{query}"
-      - "&eClick para escribir una búsqueda."
+      - "&eClic para escribir una búsqueda."
     category-name: "&aCategoría"
     category-lore:
       - "&7Actual: &f{category}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     sort-name: "&bOrden"
     sort-lore:
       - "&7Actual: &f{sort}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     favorites-name: "&eFavoritos"
     favorites-lore:
       - "&7Vista: &f{state}"
-      - "&eClick para alternar."
+      - "&eClic para alternar."
     my-protections-name: "&aMis protecciones"
     my-protections-lore:
       - "&7Regresa a la lista desde donde entraste."
@@ -1296,61 +1310,61 @@ gui:
     title-lore:
       - "&7Actual: &f{value}"
       - "&7Máximo: &f{max} caracteres"
-      - "&eClick para editar por chat."
+      - "&eClic para editar por chat."
     icon-name: "&aIcono"
     icon-lore:
       - "&7Material: &f{value}"
-      - "&eClick para elegir."
+      - "&eClic para elegir."
     description-name: "&eDescripción"
     description-lore:
       - "&7Actual: &f{value}"
       - "&7Máximo: &f{max} caracteres"
-      - "&eClick para editar por chat."
+      - "&eClic para editar por chat."
     visibility-name: "&bVisibilidad"
     visibility-lore:
       - "&7Actual: {value}"
       - ""
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
       - "&8Privada → Pública abierta → Pública cerrada"
     category-name: "&aCategoría"
     category-lore:
       - "&7Actual: &f{value}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     welcome-name: "&dMensaje de bienvenida"
     welcome-lore:
       - "&7Actual: &f{value}"
       - "&7Máximo: &f{max} caracteres"
-      - "&eClick para editar por chat."
+      - "&eClic para editar por chat."
     visit-point-name: "&bPunto de visita"
     visit-point-lore:
       - "&7Actual: &f{value}"
-      - "&eClick izquierdo: &7usar tu posición"
-      - "&eClick derecho: &7restablecer"
+      - "&eClic izquierdo: &7usar tu posición"
+      - "&eClic derecho: &7restablecer"
     hologram-name: "&6Holograma"
     hologram-lore:
       - "&7Estado actual: {value}"
       - "&7Estado por defecto: {default}"
       - ""
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     stats-name: "&bEstadísticas"
     stats-lore:
       - "&7Visitas: &f{visits}"
     featured-name: "&6Destacada (admin)"
     featured-lore:
       - "&7Estado: {value}"
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
     hidden-name: "&cOculta (admin)"
     hidden-lore:
       - "&7Estado: {value}"
       - "&7Oculta la entrada sin cambiar su dueño."
-      - "&eClick para cambiar."
+      - "&eClic para cambiar."
 
   public-icon:
     title: "&8Selecciona un icono"
     item-name: " "
     item-lore:
       - "&7Estado: {state}"
-      - "&eClick para seleccionar."
+      - "&eClic para seleccionar."
 
 directory:
   all: "Todos"

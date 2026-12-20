@@ -1,3 +1,5 @@
+# ES: Formularios para Bedrock. Usa inventory-menus para conservar el inventario en menús concretos.
+# ES: Por ejemplo, inventory-menus: [public-directory]. Los identificadores están en menus.yml.
 # Native Geyser/Floodgate forms. Java players always use inventories.
 native-forms: true
 fallback-to-inventory: true

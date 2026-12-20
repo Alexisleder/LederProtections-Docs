@@ -1,12 +1,14 @@
 # Compatibility
 
-## 1.6.3 preview
+## Stable release 1.6.3
+
+[Download 1.6.3 on Modrinth](https://modrinth.com/plugin/lederprotections/version/GhKSGjF7)
 
 The final JAR passed local Paper 26.3 menu checks with simulated players, WorldEdit 7.4.6, WorldGuard 7.0.21 and LuckPerms 5.5.95. Geyser and Floodgate checks used simulated form responses. Physical mobile interaction remains unverified.
 
 During development, PlaceholderAPI 2.12.2 failed to initialize on our Paper 26.3 setup. LederProtections started without the optional integration. The same PlaceholderAPI build passed synchronous and asynchronous checks on Paper 1.21.8. [Release notes](https://github.com/Alexisleder/LederProtections-Docs/wiki/Release-1.6.3).
 
-## Stable release 1.6.2
+## Previous release 1.6.2
 
 [Download 1.6.2 on Modrinth](https://modrinth.com/plugin/lederprotections/version/ZfVzsYP9)
 

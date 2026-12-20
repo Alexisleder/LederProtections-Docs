@@ -1,4 +1,7 @@
-# GUI theme for server administrators. Zero-based slots; see docs/GUI_THEMES.md.
+# ES: La primera fila usa los espacios 0 a 8. Cada fila adicional suma 9.
+# EN: The first row uses slots 0 through 8. Add 9 for each additional row.
+# ES: Personaliza los botones existentes sin repetir espacios ni cambiar sus identificadores.
+# EN: Customize existing buttons while keeping their IDs and assigning distinct slots.
 # Missing fields inherit the bundled layout. Invalid reloads keep the previous theme.
 # HeadDatabase IDs must be quoted. Icons may use material, texture, base64, hdb,
 # custom-model-data, item-model, name and lore. Never put executable commands here.

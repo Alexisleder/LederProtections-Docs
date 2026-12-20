@@ -1,6 +1,11 @@
 # ============================================================
 # LederProtections - Configuración principal / Main configuration
 # ============================================================
+# ES: Piedras y precios en stones.yml. Menús Java en menus.yml y formularios en bedrock-menus.yml.
+# EN: Stones and prices in stones.yml. Java menus in menus.yml and forms in bedrock-menus.yml.
+# ES: WorldGuard gestiona regiones. Usa /lep inspect para consultar las reglas de cada rol.
+# EN: WorldGuard manages regions. Use /lep inspect to review rules for each role.
+
 resource-pack:
   # LP does not include, host, send or remove resource packs.
   # off: vanilla menus. external: track the pack delivered by your server/manager.
@@ -9,40 +14,7 @@ resource-pack:
     # Exact UUID of the pack containing YOUR menu assets. Reconnect after changing.
     pack-id: ""
 
-#
-# ES:
-# LederProtections usa WorldGuard como backend de regiones, pero mantiene
-# su propio motor de reglas para controlar permisos finos por rol:
-#
-# - Dueño
-# - Codueño
-# - Miembro
-# - Visitante
-# - Bloqueado
-#
-# EN:
-# LederProtections uses WorldGuard as its region backend, but keeps
-# its own rule engine for fine-grained permissions by role:
-#
-# - Owner
-# - Co-owner
-# - Member
-# - Visitor
-# - Blocked
-#
-# ES: Las piedras de protección se configuran en stones.yml.
-# EN: Protection stones are configured in stones.yml.
-#
-# ES: Mantén debug en false en producción.
-# EN: Keep debug disabled in production.
-# ============================================================
-
-# ES: Idioma usado por el plugin.
-# EN: Language used by the plugin.
-#
-# Opciones / Options:
-# - es
-# - en
+# Idioma / Language (es, en)
 language: "es"
 
 # ES: Controla la consulta al tocar una piedra ajena. No concede permisos de edición.
@@ -108,6 +80,10 @@ worlds:
 # stores protections, owners, members, blocked players, rules and bounds.
 # ============================================================
 
+# ES: Para respaldar, detén el servidor y copia la carpeta completa del plugin y los datos de WorldGuard.
+# EN: For backups, stop the server and copy the entire plugin folder and WorldGuard data.
+# ES: Conserva public-protections.pending/ junto a public-protections.yml.
+# EN: Keep public-protections.pending/ together with public-protections.yml.
 storage:
   protections:
     # ES: Guarda usando archivo temporal + reemplazo seguro.
@@ -615,10 +591,10 @@ shop:
   # EN: Allows buying stones from the GUI.
   buy-enabled: true
 
-  # ES: Bloquea compras al alcanzar el limite global o por tipo. Solo cuentan protecciones colocadas.
+  # ES: Bloquea compras al alcanzar el límite global o por tipo. Solo cuentan protecciones colocadas.
   # EN: Block purchases at the global or type cap. Only placed protections count.
   prevent-purchase-at-limit: true
-  # ES: Ocultar opciones sin permiso o con limite alcanzado.
+  # ES: Ocultar opciones sin permiso o con límite alcanzado.
   # EN: Hide entries without permission or at capacity.
   hide-locked-stones: false
   hide-limit-reached-stones: false
@@ -946,6 +922,8 @@ public-protections:
   welcome-message:
     cooldown-seconds: 30
   storage:
+    # ES: Intervalo para agrupar visitas. Los favoritos se guardan por separado sin esperar este intervalo.
+    # EN: Visits are batched on this interval. Favorites do not wait for it.
     visit-save-interval-seconds: 60
   categories:
     builds:
